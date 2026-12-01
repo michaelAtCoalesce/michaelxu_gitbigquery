@@ -1,0 +1,9 @@
+@id("6f1d2c3a-5555-4a1a-9a1a-000000000005")
+@nodeType("SQLWork")
+SELECT
+  S.ORDER_ID,
+  S.CODE,
+  S.AMOUNT,
+  T.TOTAL
+FROM {{ ref("TARGET", "STG_ORDERS") }} S
+JOIN {{ ref("TARGET", "ORDER_TOTALS") }} T ON S.ORDER_ID = T.ORDER_ID
