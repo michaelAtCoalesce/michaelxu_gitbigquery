@@ -50,7 +50,7 @@ operation:
           columnCounter: 0919a5b0-793d-4787-a687-64f20eb4b328
           stepCounter: e6550587-b53e-436b-aaf4-fc186953556c
         config: {}
-        dataType: NUMERIC(12, 2)
+        dataType: NUMERIC(14, 2)
         defaultValue: ""
         description: ""
         name: AMOUNT
