@@ -1,0 +1,7 @@
+@id("6f1d2c3a-7777-4a1a-9a1a-000000000007")
+@nodeType("SQLWork")
+SELECT
+  ORDER_ID,
+  CODE,
+  AMOUNT_X2 + 1 AS TOTAL
+FROM {{ ref("TARGET2", "STG_ORDERS") }}

@@ -4,3 +4,5 @@ defaultStorageMapping: TARGET
 locations:
   - SRC
   - TARGET
+  - SRC2
+  - TARGET2

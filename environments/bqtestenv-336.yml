@@ -9,3 +9,9 @@ mappingDefinitions:
   TARGET:
     database: sales-eng-project
     schema: tra3355_bq_test
+  SRC2:
+    database: sales-eng-project
+    schema: tra3355_bq_test2
+  TARGET2:
+    database: sales-eng-project
+    schema: tra3355_bq_test2
