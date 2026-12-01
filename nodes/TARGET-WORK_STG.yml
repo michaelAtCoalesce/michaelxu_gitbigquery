@@ -1,0 +1,63 @@
+fileVersion: 1
+id: 6f1d2c3a-8888-4a1a-9a1a-000000000008
+name: WORK_STG
+operation:
+  config:
+    insertStrategy: INSERT
+    materializationType: table
+    testsEnabled: false
+    truncateBefore: true
+  database: ""
+  deployEnabled: true
+  description: ""
+  isMultisource: false
+  locationName: TARGET
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - columnReference:
+          columnCounter: c8888001-0000-4000-8000-000000000001
+          stepCounter: 6f1d2c3a-8888-4a1a-9a1a-000000000008
+        config: {}
+        dataType: NUMERIC
+        description: ""
+        name: ORDER_ID
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: ORDER_ID
+                stepCounter: 6f1d2c3a-1111-4a1a-9a1a-000000000001
+            transform: ""
+      - columnReference:
+          columnCounter: c8888001-0000-4000-8000-000000000002
+          stepCounter: 6f1d2c3a-8888-4a1a-9a1a-000000000008
+        config: {}
+        dataType: NUMERIC(14, 2)
+        description: ""
+        name: AMOUNT
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: AMOUNT
+                stepCounter: 6f1d2c3a-1111-4a1a-9a1a-000000000001
+            transform: ""
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases:
+          STG_ORDERS: 6f1d2c3a-1111-4a1a-9a1a-000000000001
+        dependencies:
+          - locationName: TARGET
+            nodeName: STG_ORDERS
+        join:
+          joinCondition: FROM {{ ref('TARGET', 'STG_ORDERS') }} STG_ORDERS
+        name: WORK_STG
+        noLinkRefs: []
+  name: WORK_STG
+  overrideSQL: false
+  schema: ""
+  sqlType: Stage
+  type: sql
+  version: 1
+type: Node
