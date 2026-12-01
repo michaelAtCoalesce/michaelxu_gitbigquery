@@ -1,0 +1,84 @@
+fileVersion: 1
+id: e467b006-0c6c-463e-be35-12a9a5a74160
+name: SRC_ORDERS
+operation:
+  database: sales-eng-project
+  deployEnabled: true
+  description: ""
+  locationName: SRC
+  metadata:
+    columns:
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 9644ff72-0d7d-44f2-bd09-c74b3efd94ec
+          stepCounter: e467b006-0c6c-463e-be35-12a9a5a74160
+        config: {}
+        dataType: INT64
+        defaultValue: ""
+        description: ""
+        name: ID
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 57cab00a-7161-4d92-84c0-a923f6832343
+          stepCounter: e467b006-0c6c-463e-be35-12a9a5a74160
+        config: {}
+        dataType: STRING(10)
+        defaultValue: ""
+        description: ""
+        name: CODE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: c60384a2-d6d0-453c-9c92-a072577ca1b6
+          stepCounter: e467b006-0c6c-463e-be35-12a9a5a74160
+        config: {}
+        dataType: NUMERIC(12, 2)
+        defaultValue: ""
+        description: ""
+        name: AMOUNT
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: c6d3ebd3-9e1c-4f65-8076-220ace31ba54
+          stepCounter: e467b006-0c6c-463e-be35-12a9a5a74160
+        config: {}
+        dataType: TIMESTAMP
+        defaultValue: ""
+        description: ""
+        name: CREATED_AT
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+  name: SRC_ORDERS
+  schema: tra3355_bq_test
+  sqlType: Source
+  type: sourceInput
+  version: 1
+type: Node

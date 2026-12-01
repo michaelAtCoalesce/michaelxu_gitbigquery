@@ -1,0 +1,9 @@
+@id("6f1d2c3a-1111-4a1a-9a1a-000000000001")
+@nodeType("SQLWork")
+SELECT
+  ID AS ORDER_ID,
+  CODE,
+  AMOUNT,
+  AMOUNT * 2 AS AMOUNT_X2,
+  CREATED_AT
+FROM {{ ref("SRC", "SRC_ORDERS") }}
