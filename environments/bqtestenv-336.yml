@@ -1,0 +1,11 @@
+fileVersion: 1
+id: "336"
+name: bqtestenv
+type: Environment
+mappingDefinitions:
+  SRC:
+    database: sales-eng-project
+    schema: tra3355_bq_test
+  TARGET:
+    database: sales-eng-project
+    schema: tra3355_bq_test
