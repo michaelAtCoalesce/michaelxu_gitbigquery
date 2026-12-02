@@ -5,7 +5,7 @@ SELECT
   S.CODE,
   S.AMOUNT,
   T.TOTAL,
-  tra3355_bq_test.SAME(U.Y) AS YY,
+  tra3355_bq_test.SAME(U.Y2) AS YY,
   tra3355_bq_test.SAME(S.AMOUNT) AS `select`,
   tra3355_bq_test.SAME(S.CODE) AS lower_name
 FROM {{ ref("TARGET", "STG_ORDERS") }} S

@@ -5,6 +5,7 @@ SELECT
   tra3355_bq_test.MY_UDF(2) AS S,
   o.MAX_ID,
   o.TIER,
-  o.X
+  o.X,
+  tra3355_bq_test.SAME(o.GOOD2) AS G3
 FROM (SELECT ORDER_ID FROM {{ ref("TARGET2", "STG_ORDERS") }}) t
-JOIN {{ ref("TARGET2", "ORDER_TOTALS") }} o ON o.ORDER_ID = t.ORDER_ID
+JOIN {{ ref("TARGET2", "ORDER_TOTALS_R") }} o ON o.ORDER_ID = t.ORDER_ID
