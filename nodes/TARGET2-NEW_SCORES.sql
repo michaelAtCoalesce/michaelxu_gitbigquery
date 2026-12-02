@@ -4,6 +4,7 @@ SELECT
   t.ORDER_ID,
   tra3355_bq_test.MY_UDF(2) AS S,
   o.MAX_ID,
-  o.TIER
+  o.TIER,
+  o.X
 FROM (SELECT ORDER_ID FROM {{ ref("TARGET2", "STG_ORDERS") }}) t
 JOIN {{ ref("TARGET2", "ORDER_TOTALS") }} o ON o.ORDER_ID = t.ORDER_ID

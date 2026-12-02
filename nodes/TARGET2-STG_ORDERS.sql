@@ -9,6 +9,7 @@ SELECT
   tra3355_bq_test.MY_UDF(5) AS TIER,
   CAST(ID AS NUMERIC) AS N,
   tra3355_bq_test.MY_UDF(8) AS TIER2,
+  tra3355_bq_test.F_STR() AS X,
   tra3355_bq_test.F_ARR() AS A_ARR,
   tra3355_bq_test.F_STRUCT() AS A_STRUCT,
   tra3355_bq_test.F_ARRSTRUCT() AS A_ARRSTRUCT,
