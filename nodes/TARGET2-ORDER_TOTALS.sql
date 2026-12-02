@@ -4,7 +4,7 @@ SELECT
   ORDER_ID,
   CODE,
   AMOUNT_X2 + 1 AS TOTAL,
-  CAST(tra3355_bq_test.MY_UDF(1) AS STRING) AS SCORE,
+  tra3355_bq_test.MY_UDF(1) AS SCORE,
   tra3355_bq_test.MY_UDF(3) AS MAX_ID,
   TIER
 FROM {{ ref("TARGET2", "STG_ORDERS") }}
