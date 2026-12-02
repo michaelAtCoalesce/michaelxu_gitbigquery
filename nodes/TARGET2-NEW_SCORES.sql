@@ -1,0 +1,8 @@
+@id("6f1d2c3a-8888-4a1a-9a1a-000000000008")
+@nodeType("SQLWork")
+SELECT
+  t.ORDER_ID,
+  tra3355_bq_test.MY_UDF(2) AS S,
+  o.MAX_ID
+FROM (SELECT ORDER_ID FROM {{ ref("TARGET2", "STG_ORDERS") }}) t
+JOIN {{ ref("TARGET2", "ORDER_TOTALS") }} o ON o.ORDER_ID = t.ORDER_ID
