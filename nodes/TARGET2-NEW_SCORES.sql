@@ -2,5 +2,7 @@
 @nodeType("SQLWork")
 SELECT
   ORDER_ID,
-  TOTAL
+  TOTAL,
+  tra3355_bq_test.SAME(B_STR) AS C_STR,
+  tra3355_bq_test.SAME(B_ARRSTRUCT) AS C_ARRSTRUCT
 FROM {{ ref("TARGET2", "ORDER_TOTALS") }}
