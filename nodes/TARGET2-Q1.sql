@@ -2,5 +2,6 @@
 @nodeType("SQLWork")
 SELECT
   L1.ORDER_ID,
-  L1.CODE
+  L1.CODE,
+  tra3355_bq_test.SAME(L1.U) AS U
 FROM {{ ref("TARGET2", "L1") }}

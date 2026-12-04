@@ -2,6 +2,7 @@
 @nodeType("SQLWork")
 SELECT
   ORDER_ID,
-  CODE
+  CODE,
+  tra3355_bq_test.SAME(U) AS U
 FROM {{ ref("TARGET2", "L1") }}
-WHERE ORDER_ID IN (SELECT ORDER_ID FROM {{ ref_no_link('TARGET2', 'L2') }})
+WHERE ORDER_ID IN (SELECT ORDER_ID FROM {{ ref_no_link('TARGET2', 'L2') }} WHERE U IS NOT NULL)

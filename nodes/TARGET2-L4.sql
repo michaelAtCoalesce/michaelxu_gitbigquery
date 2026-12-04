@@ -2,5 +2,6 @@
 @nodeType("SQLWork")
 SELECT
   ORDER_ID,
-  CODE
+  CODE,
+  U
 FROM {{ ref("TARGET2", "L3") }}

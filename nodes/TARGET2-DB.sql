@@ -2,5 +2,6 @@
 @nodeType("SQLWork")
 @materializationType("view")
 SELECT
-  ORDER_ID
+  ORDER_ID,
+  tra3355_bq_test.SAME(ST) AS SB
 FROM {{ ref("TARGET2", "L1") }}

@@ -2,5 +2,6 @@
 @nodeType("SQLWork")
 @materializationType("view")
 SELECT
-  ORDER_ID
+  ORDER_ID,
+  U
 FROM {{ ref("TARGET2", "VV2") }}
