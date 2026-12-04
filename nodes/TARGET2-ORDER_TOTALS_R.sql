@@ -5,6 +5,7 @@ SELECT
   CODE,
   tra3355_bq_test.SAME(AMOUNT_X2 + 1) AS TOTAL,
   X,
+  W AS W2,
   Y AS Y2,
   tra3355_bq_test.SAME(A_ARR) AS B_ARR,
   tra3355_bq_test.SAME(A_STRUCT) AS B_STRUCT,

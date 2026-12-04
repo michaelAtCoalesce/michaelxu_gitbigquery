@@ -8,6 +8,7 @@ SELECT
   CREATED_AT,
   tra3355_bq_test.SAME(CAST(ID AS BIGNUMERIC)) AS N,
   CAST(1 AS INT64) AS Z,
+  tra3355_bq_test.MY_UDF(4) AS W,
   tra3355_bq_test.F_STR() AS X,
   tra3355_bq_test.F_DATE() AS Y,
   tra3355_bq_test.F_ARR() AS A_ARR,

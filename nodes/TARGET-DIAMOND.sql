@@ -5,6 +5,7 @@ SELECT
   S.CODE,
   S.AMOUNT,
   T.TOTAL,
+  U.W AS UW,
   tra3355_bq_test.SAME(U.X) AS UX,
   tra3355_bq_test.SAME(U.Z) AS UZ,
   tra3355_bq_test.SAME(S.AMOUNT) AS `select`,
