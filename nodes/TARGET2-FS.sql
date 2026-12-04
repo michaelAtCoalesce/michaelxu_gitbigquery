@@ -1,0 +1,5 @@
+@id("7a1d2c3a-0068-4a1a-9a1a-000000000068")
+@nodeType("SQLWork")
+SELECT
+  x.ORDER_ID
+FROM (SELECT ORDER_ID, CODE FROM {{ ref("TARGET2", "L2") }}) x
