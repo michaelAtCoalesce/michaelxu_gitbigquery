@@ -3,6 +3,5 @@
 @materializationType("view")
 SELECT
   ORDER_ID,
-  tra3355_bq_test.SAME(N) AS N2,
-  tra3355_bq_test.SAME(TIER2) AS T3
+  N AS N2
 FROM {{ ref("TARGET2", "STG_ORDERS") }}
