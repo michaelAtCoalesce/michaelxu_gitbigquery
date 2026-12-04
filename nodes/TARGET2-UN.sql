@@ -1,0 +1,9 @@
+@id("7a1d2c3a-0017-4a1a-9a1a-000000000017")
+@nodeType("SQLWork")
+SELECT
+  ORDER_ID
+FROM {{ ref("TARGET2", "L1") }}
+UNION ALL
+SELECT
+  ORDER_ID
+FROM {{ ref("TARGET2", "L2") }}
