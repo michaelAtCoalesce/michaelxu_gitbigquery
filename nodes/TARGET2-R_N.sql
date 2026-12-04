@@ -2,5 +2,6 @@
 @nodeType("SQLWork")
 SELECT
   ORDER_ID AS K,
-  N2 AS M
+  N2 AS M,
+  tra3355_bq_test.SAME(T3) AS T4
 FROM {{ ref("TARGET2", "V_N") }}
