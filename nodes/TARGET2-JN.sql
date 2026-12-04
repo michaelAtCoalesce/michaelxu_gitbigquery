@@ -4,4 +4,4 @@ SELECT
   ORDER_ID,
   CODE
 FROM {{ ref("TARGET2", "L1") }}
-WHERE 1 = 1 {% if true %}AND ORDER_ID > 0{% endif %}
+WHERE ORDER_ID IN (SELECT ORDER_ID FROM {{ ref_no_link('TARGET2', 'L2') }})
