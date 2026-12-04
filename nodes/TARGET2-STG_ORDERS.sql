@@ -9,6 +9,7 @@ SELECT
   tra3355_bq_test.SAME(CAST(ID AS BIGNUMERIC)) AS N,
   CAST(1 AS INT64) AS Z,
   tra3355_bq_test.F_STR() AS X,
+  tra3355_bq_test.F_DATE() AS Y,
   tra3355_bq_test.F_ARR() AS A_ARR,
   tra3355_bq_test.F_STRUCT() AS A_STRUCT,
   tra3355_bq_test.F_ARRSTRUCT() AS A_ARRSTRUCT,
