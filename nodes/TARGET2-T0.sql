@@ -2,5 +2,7 @@
 @nodeType("SQLWork")
 SELECT
   CAST(ID AS INT64) AS ID,
-  CODE
+  CODE,
+  tra3355_bq_test.MY_UDF(ID) AS TU,
+  tra3355_bq_test.F_JSON() AS TJ
 FROM {{ ref("SRC2", "SRC_ORDERS") }}

@@ -3,5 +3,6 @@
 SELECT
   ORDER_ID,
   CODE,
-  U
-FROM {{ ref("TARGET2", "L1") }}
+  U,
+  CAST(1 AS INT64) AS NEWC
+FROM {{ ref("TARGET2", "L1X") }}

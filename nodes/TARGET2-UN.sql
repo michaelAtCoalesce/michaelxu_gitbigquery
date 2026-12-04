@@ -3,7 +3,7 @@
 SELECT
   ORDER_ID,
   tra3355_bq_test.SAME(U) AS U
-FROM {{ ref("TARGET2", "L1") }}
+FROM {{ ref("TARGET2", "L1X") }}
 UNION ALL
 SELECT
   ORDER_ID,

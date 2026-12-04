@@ -4,4 +4,4 @@
 SELECT
   ORDER_ID,
   U
-FROM {{ ref("TARGET2", "L1") }}
+FROM {{ ref("TARGET2", "L1X") }}

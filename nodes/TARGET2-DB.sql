@@ -4,4 +4,4 @@
 SELECT
   ORDER_ID,
   tra3355_bq_test.SAME(ST) AS SB
-FROM {{ ref("TARGET2", "L1") }}
+FROM {{ ref("TARGET2", "L1X") }}

@@ -6,4 +6,4 @@ SELECT
   tra3355_bq_test.SAME(U) AS _x1,
   tra3355_bq_test.SAME(U) AS `Mixed Case 2`,
   tra3355_bq_test.SAME(AST) AS `from`
-FROM {{ ref("TARGET2", "L1") }}
+FROM {{ ref("TARGET2", "L1X") }}

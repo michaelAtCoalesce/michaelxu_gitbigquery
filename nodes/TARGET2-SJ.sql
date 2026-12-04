@@ -6,5 +6,5 @@ SELECT
   tra3355_bq_test.SAME(a.U) AS UA,
   tra3355_bq_test.SAME(b.ST.a) AS STA,
   tra3355_bq_test.SAME(a.AMOUNT) AS AMT
-FROM {{ ref("TARGET2", "L1") }} a
-JOIN {{ ref("TARGET2", "L1") }} b ON a.ORDER_ID = b.ORDER_ID
+FROM {{ ref("TARGET2", "L1X") }} a
+JOIN {{ ref("TARGET2", "L1X") }} b ON a.ORDER_ID = b.ORDER_ID
